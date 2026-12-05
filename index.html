@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaperNest Stationery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+ <header>
+
+    <div class="logo">
+        <h1>PaperNest</h1>
+    </div>
+
+    <div class="search-area">
+
+        <input type="text"
+            id="searchBox"
+            placeholder="Search products...">
+
+            <button onclick="searchProducts()">
+                Search
+            </button>
+        
+        <a href="cart.html">
+        <button>
+            Cart (<span id="cartCount">0</span>)
+        </button>
+        </a>
+
+        <button>Account</button>
+
+    </div>
+
+</header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="shop.html">Shop</a>
+        <a href="offers.html">Offers</a>
+        <a href="blog.html">Blog</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h2>Simple Tools for Brilliant Ideas</h2>
+
+            <p>
+                Discover premium stationery for students,
+                professionals and creatives.
+            </p>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="images/hero-stationery.png"
+                alt="Modern stationery workspace">
+
+        </div>
+
+    </section>
+    <section class="offers-page">
+
+    <h2>Special Offers</h2>
+
+        <a href="shop.html" class="offer-banner">
+
+            <img src="images/Sale/backToSchool.jpg"
+                alt="Back to School Sale">
+
+        </a>
+
+</section>
+    <section class="categories">
+
+        <h2>Product Categories</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <a href="pens.html">
+
+                    <img src="images/Pens/CobaltBallpoint.png"
+                        alt="Blue cobalt ballpoint pen">
+                    <h3>Pens</h3>
+
+                </a>
+                </div>
+
+            <div class="card">
+
+                <a href="notebooks.html">
+
+                    <img src="images/Notebooks/BlueLinenNotebook.png"
+                        alt="Blue linen notebook">
+
+                    <h3>Notebooks</h3>
+
+                </a>
+
+            </div>
+
+            <div class="card">
+
+                <a href="art.html">
+
+                    <img src="images/Art/Colouredpencils.png"
+                        alt="Set of coloured pencils">
+
+                    <h3>Art Supplies</h3>
+
+                </a>
+
+            </div>
+
+            <div class="card">
+                <a href="office-supplies.html">
+                    <img src="images/Office Accesories/DeskOrganiser.png"
+                        alt="Desk organiser for stationery storage">
+                    <h3>Office Accessories</h3>
+                </a>
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section class="featured">
+
+        <h2 class="featured-title">Featured Products</h2>
+
+        <div class="products">
+
+            <div class="product">
+                <img src="images/Pens/CobaltBallpoint.png"
+                    alt="Blue cobalt ballpoint pen">
+
+                <h3>Cobalt Ballpoint Pen</h3>
+                <p class="featured-tag">Best Seller</p>
+
+                <p>$4.99</p>
+
+
+                <button onclick="addToCart()">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product">
+                <img src="images/Notebooks/BlueLinenNotebook.png"
+                    alt="Blue linen notebook">
+
+                <h3>Blue Linen Notebook</h3>
+
+                <p>$9.99</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+            <div class="product">
+                <img src="images/Art/Colouredpencils.png"
+                    alt="Set of coloured pencils">
+
+                <h3>Coloured Pencils</h3>
+
+                <p>$5.99</p>
+
+                <button>Add to Cart</button>
+            </div>
+
+        </div>
+
+    </section>
+        </div>
+    </section>
+    <section class="video-section">
+
+        <h2>Discover PaperNest</h2>
+
+        <p>
+            Promotional video showcasing PaperNest stationery products,
+            creative workspaces, and office supplies.
+        </p>
+
+        <video
+            autoplay
+            muted
+            loop
+            controls
+            width="800"
+            aria-label="Promotional video showcasing PaperNest stationery products">
+
+            <source src="video/promotional_video.mp4" type="video/mp4">
+
+            Your browser does not support the video tag.
+
+        </video>
+
+    </section>
+    <footer>
+
+        <p>&copy; 2026 PaperNest Stationery</p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com/">Facebook</a>
+
+            <a href="https://www.instagram.com/">Instagram</a>
+
+            <a href="https://www.linkedin.com/">LinkedIn</a>
+
+            <a href="https://www.pinterest.com/">Pinterest</a>
+
+            <a href="https://www.x.com/">X</a>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
